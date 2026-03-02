@@ -21,6 +21,7 @@ public class ChatController {
     public ChatMessage addUser(@Payload ChatMessage message, SimpMessageHeaderAccessor headerAccessor) {
         // Add new User to chat
         headerAccessor.getSessionAttributes().put("username", message.getSender());
+        return message;
     }
 
 }
