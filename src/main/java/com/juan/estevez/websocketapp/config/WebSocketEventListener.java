@@ -2,7 +2,6 @@ package com.juan.estevez.websocketapp.config;
 
 import com.juan.estevez.websocketapp.MessageType;
 import com.juan.estevez.websocketapp.domain.ChatMessage;
-import lombok.RequiredArgsConstructor;
 import org.springframework.context.event.EventListener;
 import org.springframework.messaging.simp.SimpMessageSendingOperations;
 import org.springframework.messaging.simp.stomp.StompHeaderAccessor;

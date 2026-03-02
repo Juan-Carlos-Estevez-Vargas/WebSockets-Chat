@@ -1,7 +1,6 @@
 package com.juan.estevez.websocketapp.domain;
 
 import com.juan.estevez.websocketapp.MessageType;
-import lombok.*;
 
 public class ChatMessage {
 
